@@ -4,7 +4,7 @@ This program is a under heavy refactoring and in progress of documenting of koev
 Refactoring is still in progress.
 
 ### Introduction
-Koeva is a utility and/or template which is intended to run on Raspberry-Pi as a fully functional grade classification of Green Coffee Bean (GBC). This program make use of opencv as an assist functor to analize the green bean coffee.
+Koeva is a utility and/or template which is intended to run on Raspberry-Pi as a fully functional grade classification of Green Coffee Bean (GBC). This program make use of [OpenCV](https://www.opencv.org/) as an assist functor to analize the green bean coffee.
 
 * API Concept : All of koeva function and macro use `kv` namespace.
 
