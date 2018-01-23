@@ -72,4 +72,4 @@ The primary goal of this feature is to hold session state of koeva program holdi
    This functor freed memory allocated by koeva_session
 
 ### Example
-   See simple example [here](https://github.com/Alsve/koeva/blob/master/test-basic-structure/libkoeva-test.c)
+   See simple example [here](https://github.com/Alsve/koeva/blob/master/test-basic-structure/libkoeva-test.c).
