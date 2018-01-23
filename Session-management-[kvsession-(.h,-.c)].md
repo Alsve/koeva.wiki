@@ -67,6 +67,6 @@ The primary goal of this feature is to hold session state of koeva program holdi
 
    This functor return allocated memory of keova_session and asign it to left-value variable.
 
- * **void koeva_session_destroy(struct koeva_session*)**
+ * **void koeva_session_destroy(struct koeva_session\*)**
 
    This functor freed memory allocated by koeva_session
