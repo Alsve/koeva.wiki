@@ -13,7 +13,7 @@ Moreover, `struct koeva_menu_map_t` is an implementation of hash map table. Lear
 ### Basic data structure
  * **struct koeva_menu_map_t**
 
-   This structure is a unit of menu, it is consist of:
+   This structure is a unit of menu, it consist of:
 
     1.  _char id[11]_: hold id of menu, that will be queried during loop menu selection
     2.  _char menu_string[4][21]_: hold string that will be printed to LCD 4 x 20 [+1 for null character]
