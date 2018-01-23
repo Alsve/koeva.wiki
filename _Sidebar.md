@@ -1,0 +1,4 @@
+This program is free software; you can redistribute it and/or
+modify it under the terms of the BSD 3-Clause License as 
+published by the BSD Organization; 3-Clause version of the
+license.
