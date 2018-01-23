@@ -70,3 +70,6 @@ The primary goal of this feature is to hold session state of koeva program holdi
  * **void koeva_session_destroy(struct koeva_session\*)**
 
    This functor freed memory allocated by koeva_session
+
+### Example
+   See simple example [here](https://github.com/Alsve/koeva/blob/master/test-basic-structure/libkoeva-test.c)
