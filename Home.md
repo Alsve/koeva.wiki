@@ -3,3 +3,6 @@ Welcome to Koeva Wiki page!
 * [Koeva API Introduction](https://github.com/Alsve/koeva/wiki/Koeva-API-introduction)
 * [Menu Management [kvmenu (.h)]](https://github.com/Alsve/koeva/wiki/Menu-Management-%5Bkvmenu-(.h)%5D)
 * [Session Management [kvsession (.h, .c)]](https://github.com/Alsve/koeva/wiki/Session-management-%5Bkvsession-(.h,-.c)%5D)
+
+### LICENSE
+See here. [link](https://github.com/Alsve/koeva/blob/master/LICENSE)
